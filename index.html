@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Girls — Comprehensive BFI Study Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root {
+    --burgundy: #6B1A2A;
+    --deep-red: #9B2335;
+    --rose: #C9536A;
+    --blush: #E8A0AE;
+    --pale-pink: #F7E8EC;
+    --cream: #FAF6F0;
+    --warm-white: #FFFDF9;
+    --charcoal: #1C1C1E;
+    --graphite: #3A3A3C;
+    --slate: #5A5A5E;
+    --fog: #9A9A9E;
+    --gold: #B8860B;
+    --amber: #D4920E;
+    --sage: #4A6741;
+    --teal: #2A6B6B;
+    --indigo: #3A3A7A;
+    --shadow: rgba(107,26,42,0.12);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.8;
+    font-size: 15px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--burgundy);
+    color: white;
+    text-align: center;
+    padding: 64px 24px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      45deg, rgba(255,255,255,0.02) 0, rgba(255,255,255,0.02) 1px,
+      transparent 1px, transparent 12px
+    );
+  }
+  .hero-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--blush);
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .hero h1 span { color: var(--blush); }
+  .hero-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 28px;
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  }
+  .hero-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--blush);
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+
+  /* ── NAV ── */
+  .nav-bar {
+    background: var(--charcoal);
+    position: sticky; top: 0; z-index: 100;
+    padding: 0 24px;
+    display: flex; align-items: center;
+    overflow-x: auto;
+    gap: 0;
+    border-bottom: 2px solid var(--deep-red);
+  }
+  .nav-bar::-webkit-scrollbar { height: 0; }
+  .nav-bar a {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    padding: 14px 18px;
+    white-space: nowrap;
+    transition: color 0.2s, background 0.2s;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+  }
+  .nav-bar a:hover {
+    color: var(--blush);
+    background: rgba(255,255,255,0.04);
+    border-bottom-color: var(--rose);
+  }
+
+  /* ── LAYOUT ── */
+  .container { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── SECTIONS ── */
+  .section {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid rgba(107,26,42,0.12);
+  }
+
+  /* ── SECTION HEADINGS ── */
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 700;
+    color: var(--burgundy);
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--graphite);
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--blush);
+    display: inline-block;
+  }
+  h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--deep-red);
+    margin: 20px 0 8px;
+  }
+
+  /* ── ACT CARDS ── */
+  .act-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 16px;
+  }
+  @media (max-width: 680px) { .act-grid { grid-template-columns: 1fr; } }
+  .act-card {
+    background: var(--warm-white);
+    border-radius: 10px;
+    border-top: 4px solid var(--deep-red);
+    padding: 28px 24px;
+    box-shadow: 0 2px 16px var(--shadow);
+  }
+  .act-card.full { grid-column: 1 / -1; }
+  .act-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    background: var(--burgundy);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .act-card h3 {
+    font-size: 1.15rem;
+    margin-top: 4px;
+    margin-bottom: 14px;
+    border-bottom-color: var(--blush);
+  }
+  .act-card p { color: var(--graphite); margin-bottom: 10px; font-size: 14.5px; }
+
+  /* ── SIGNIFICANCE ROWS ── */
+  .sig-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+  }
+  .sig-item {
+    background: var(--pale-pink);
+    border-left: 3px solid var(--rose);
+    border-radius: 6px;
+    padding: 14px 16px;
+  }
+  .sig-item .sig-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: block;
+    margin-bottom: 5px;
+  }
+  .sig-item p { font-size: 13.5px; color: var(--graphite); }
+
+  /* ── CHARACTER CARDS ── */
+  .char-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 8px;
+  }
+  .char-card {
+    background: var(--warm-white);
+    border-radius: 10px;
+    padding: 24px 22px;
+    box-shadow: 0 2px 14px var(--shadow);
+    border-top: 4px solid var(--sage);
+    position: relative;
+  }
+  .char-card.historical { border-top-color: var(--indigo); }
+  .char-card.minor { border-top-color: var(--teal); }
+  .char-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 900;
+    color: var(--burgundy);
+    margin-bottom: 3px;
+  }
+  .char-role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--slate);
+    display: block;
+    margin-bottom: 12px;
+  }
+  .char-section {
+    margin-bottom: 10px;
+  }
+  .char-section-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--deep-red);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .char-section p, .char-section li {
+    font-size: 13.5px;
+    color: var(--graphite);
+    line-height: 1.6;
+  }
+  .char-section ul { padding-left: 18px; }
+  .char-key-quote {
+    background: var(--pale-pink);
+    border-left: 3px solid var(--rose);
+    border-radius: 4px;
+    padding: 10px 14px;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--graphite);
+    margin-top: 10px;
+  }
+  .char-tag {
+    display: inline-block;
+    background: var(--charcoal);
+    color: white;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 10px;
+    margin: 2px 2px 0 0;
+  }
+  .char-tag.theme-success { background: var(--sage); }
+  .char-tag.theme-class { background: var(--teal); }
+  .char-tag.theme-mother { background: var(--deep-red); }
+  .char-tag.theme-patriarchy { background: var(--indigo); }
+  .char-tag.theme-power { background: var(--gold); color: var(--charcoal); }
+
+  /* ── THEME BLOCKS ── */
+  .theme-block {
+    background: var(--warm-white);
+    border-radius: 12px;
+    padding: 32px 28px;
+    box-shadow: 0 2px 16px var(--shadow);
+    margin-bottom: 28px;
+  }
+  .theme-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--blush);
+  }
+  .theme-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--blush);
+    line-height: 1;
+    flex-shrink: 0;
+    min-width: 48px;
+  }
+  .theme-title-group h3 {
+    font-size: 1.25rem;
+    margin: 0 0 4px;
+    border: none;
+    padding: 0;
+    color: var(--burgundy);
+  }
+  .theme-def {
+    font-size: 13.5px;
+    color: var(--slate);
+    font-style: italic;
+    display: block;
+  }
+  .theme-message {
+    background: var(--pale-pink);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    font-size: 14px;
+    color: var(--graphite);
+  }
+  .theme-message strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  /* ── QUOTE BLOCKS ── */
+  .quote-block {
+    background: var(--cream);
+    border: 1px solid rgba(107,26,42,0.12);
+    border-left: 4px solid var(--deep-red);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin: 16px 0;
+  }
+  .quote-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    color: var(--charcoal);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+  .quote-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+    align-items: center;
+  }
+  .quote-meta-item {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 12px;
+  }
+  .qm-speaker { background: var(--burgundy); color: white; }
+  .qm-act { background: var(--charcoal); color: rgba(255,255,255,0.8); }
+  .quote-rows {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  @media (max-width: 640px) { .quote-rows { grid-template-columns: 1fr; } }
+  .quote-row-item {
+    background: var(--pale-pink);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  .quote-row-item .qri-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .quote-row-item p { font-size: 13px; color: var(--graphite); line-height: 1.55; }
+
+  /* ── TECHNIQUE BLOCKS ── */
+  .technique-block {
+    background: var(--warm-white);
+    border-radius: 10px;
+    padding: 26px 24px;
+    box-shadow: 0 2px 12px var(--shadow);
+    margin-bottom: 20px;
+    border-top: 3px solid var(--teal);
+  }
+  .technique-block.brecht { border-top-color: var(--indigo); }
+  .technique-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--teal);
+    margin-bottom: 6px;
+  }
+  .technique-block.brecht .technique-name { color: var(--indigo); }
+  .technique-def {
+    font-size: 13.5px;
+    color: var(--slate);
+    font-style: italic;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(0,0,0,0.07);
+  }
+  .tech-rows {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .tech-row-item {
+    background: rgba(42,107,107,0.06);
+    border-radius: 6px;
+    padding: 10px 13px;
+  }
+  .technique-block.brecht .tech-row-item {
+    background: rgba(58,58,122,0.06);
+  }
+  .tech-row-item .tri-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--teal);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .technique-block.brecht .tech-row-item .tri-label { color: var(--indigo); }
+  .tech-row-item p { font-size: 13px; color: var(--graphite); }
+
+  /* ── BRECHT INTRO BOX ── */
+  .brecht-intro {
+    background: linear-gradient(135deg, #f0f0ff 0%, #e8e8ff 100%);
+    border: 1px solid rgba(58,58,122,0.2);
+    border-left: 5px solid var(--indigo);
+    border-radius: 10px;
+    padding: 28px 28px;
+    margin: 24px 0 32px;
+  }
+  .brecht-intro h3 {
+    color: var(--indigo);
+    border-bottom-color: rgba(58,58,122,0.3);
+    margin-top: 0;
+  }
+  .brecht-intro p { color: var(--graphite); font-size: 14.5px; margin-bottom: 12px; }
+
+  /* ── ESSAY TOOLKIT ── */
+  .toolkit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 16px;
+  }
+  @media (max-width: 680px) { .toolkit-grid { grid-template-columns: 1fr; } }
+  .toolkit-card {
+    background: var(--warm-white);
+    border-radius: 10px;
+    padding: 24px 22px;
+    box-shadow: 0 2px 12px var(--shadow);
+    border-top: 3px solid var(--gold);
+  }
+  .toolkit-card.full { grid-column: 1 / -1; }
+  .toolkit-card h3 {
+    font-size: 1.05rem;
+    margin-top: 0;
+    margin-bottom: 14px;
+    color: var(--gold);
+    border-bottom-color: rgba(184,134,11,0.3);
+  }
+  .toolkit-card ol, .toolkit-card ul {
+    padding-left: 20px;
+    font-size: 14px;
+    color: var(--graphite);
+  }
+  .toolkit-card li { margin-bottom: 7px; line-height: 1.55; }
+  .toolkit-card li strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--deep-red);
+  }
+  .thesis-item {
+    background: var(--pale-pink);
+    border-left: 3px solid var(--rose);
+    border-radius: 5px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: var(--graphite);
+    font-style: italic;
+  }
+  .thesis-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: block;
+    margin-bottom: 5px;
+    font-style: normal;
+  }
+
+  /* ── MINI TABLE ── */
+  .mini-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    margin: 12px 0;
+  }
+  .mini-table th {
+    background: var(--burgundy);
+    color: white;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    text-align: left;
+  }
+  .mini-table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    vertical-align: top;
+    color: var(--graphite);
+  }
+  .mini-table tr:nth-child(even) td { background: var(--pale-pink); }
+
+  /* ── CALLOUT ── */
+  .callout {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: linear-gradient(135deg, rgba(155,35,53,0.06), rgba(155,35,53,0.03));
+    border: 1px solid rgba(155,35,53,0.15);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+  .callout-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .callout p {
+    font-size: 13.5px;
+    color: var(--graphite);
+    line-height: 1.6;
+  }
+  .callout p strong { color: var(--deep-red); }
+
+  /* ── ESSAY POINTS ── */
+  .essay-points {
+    background: rgba(74,103,65,0.06);
+    border: 1px solid rgba(74,103,65,0.15);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+  .essay-points .ep-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--sage);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .essay-points ul { padding-left: 18px; }
+  .essay-points li { font-size: 13.5px; color: var(--graphite); margin-bottom: 6px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 28px 24px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    margin-top: 40px;
+  }
+  footer span { color: var(--rose); }
+
+  /* ── MISC ── */
+  p { margin-bottom: 10px; }
+  strong { color: var(--charcoal); }
+  .highlight { color: var(--deep-red); font-weight: 600; }
+  .mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    background: rgba(0,0,0,0.05);
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 14px 0;
+  }
+  @media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+  .counter-arg {
+    background: rgba(184,134,11,0.08);
+    border: 1px solid rgba(184,134,11,0.2);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 12px 0;
+  }
+  .counter-arg .ca-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--amber);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .counter-arg p { font-size: 13.5px; color: var(--graphite); margin: 0; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">BFI English Literature · Complete Exam Preparation</div>
+  <h1><span>Top Girls</span></h1>
+  <div class="hero-sub">Caryl Churchill · First performed Royal Court Theatre, London, 1982</div>
+  <div class="hero-tags">
+    <span class="hero-tag">Act-by-Act Analysis</span>
+    <span class="hero-tag">Character Guide</span>
+    <span class="hero-tag">Quotations Bank</span>
+    <span class="hero-tag">Dramatic Techniques</span>
+    <span class="hero-tag">Brechtian Theatre</span>
+    <span class="hero-tag">Essay Toolkit</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav-bar">
+  <a href="#context">Context</a>
+  <a href="#acts">Act Summaries</a>
+  <a href="#characters">Characters</a>
+  <a href="#themes">Themes & Quotes</a>
+  <a href="#techniques">Dramatic Methods</a>
+  <a href="#brecht">Brechtian Theatre</a>
+  <a href="#toolkit">Essay Toolkit</a>
+</nav>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 0: CONTEXT -->
+<!-- ═══════════════════════════════════════ -->
+<div id="context" class="section">
+<div class="container">
+  <span class="section-label">Background</span>
+  <h2 class="section-title">Historical &amp; Biographical Context</h2>
+
+  <div class="two-col">
+    <div class="act-card">
+      <span class="act-badge">The Playwright</span>
+      <h3 style="margin-top:10px">Caryl Churchill (b. 1938)</h3>
+      <p>Born in London, raised in Montreal; studied at Lady Margaret Hall, Oxford. Resident Dramatist at the Royal Court Theatre (1974–75). Won multiple Obie Awards including Lifetime Achievement (2002); inducted into the American Theater Hall of Fame (2010).</p>
+      <p>Key works: <em>Cloud Nine</em> (1979), <em>Serious Money</em> (1987), <em>A Number</em> (2002). Her plays use hyperrealism and surrealism to explore class, gender, and political corruption.</p>
+    </div>
+    <div class="act-card">
+      <span class="act-badge">Political Background</span>
+      <h3 style="margin-top:10px">Thatcherism &amp; 1982</h3>
+      <p><em>Top Girls</em> premiered 28 August 1982 at the Royal Court Theatre (dir. Max Stafford-Clark) — at the height of Margaret Thatcher's power (PM 1979–1990).</p>
+      <p>Thatcher's doctrine: individualism, monetarism, capitalism, rejection of collectivist/socialist values. She famously declared there was <em>"no such thing as society."</em></p>
+      <p>The play is Churchill's direct critique: <strong>individual women's success does NOT equal liberation for all women.</strong> The central irony: Marlene celebrates Thatcher as a feminist icon while Joyce demonstrates how Thatcherism devastates working-class people.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <div class="callout-icon">★</div>
+    <p><strong>The Central Question:</strong> Is a woman who succeeds by adopting patriarchal values a feminist success or a feminist failure? Churchill's answer is embedded in the play's non-linear structure — we see the costs before we see the triumph.</p>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 1: ACT SUMMARIES -->
+<!-- ═══════════════════════════════════════ -->
+<div id="acts" class="section">
+<div class="container">
+  <span class="section-label">Section 1</span>
+  <h2 class="section-title">Act-by-Act Summary &amp; Analysis</h2>
+
+  <!-- ACT 1 -->
+  <h3>Act One — The Dinner Party (Saturday Evening)</h3>
+  <div class="act-card full" style="border-top-color: var(--deep-red);">
+    <span class="act-badge">Act 1 · Surreal · Restaurant Setting</span>
+    <h4>Key Events</h4>
+    <p>Marlene hosts a surreal dinner party in a London restaurant to celebrate her promotion to Managing Director of the Top Girls Employment Agency. Her guests are women from history, art, and legend: <strong>Isabella Bird</strong> (19th-century explorer), <strong>Lady Nijo</strong> (13th-century Japanese concubine-turned-nun), <strong>Dull Gret</strong> (subject of Bruegel's painting), <strong>Pope Joan</strong> (legendary female pope), and <strong>Patient Griselda</strong> (Chaucer/Boccaccio folkloric figure). The women eat, drink excessively, and talk over one another, sharing their stories of suffering, love, loss, and survival. Griselda arrives late.</p>
+    <p>Gret delivers a climactic monologue about leading women to storm Hell after watching her children die in war. Joan recounts giving birth in the street during a religious procession and being stoned to death. Griselda calmly describes allowing her husband to remove both children as "tests" of her obedience.</p>
+
+    <h4>Also includes (Act 1, Scenes 2 &amp; 3 — Employment Agency / Joyce's Backyard)</h4>
+    <p><strong>Scene 2:</strong> Marlene interviews Jeanine at the agency, advising her to conceal her engagement from prospective employers. <strong>Scene 3:</strong> Angie (16) and Kit (12) hide in a makeshift shelter in Joyce's garden. Angie expresses a desire to kill her mother, reveals she believes Marlene is her real mother, dresses in the fancy dress Marlene sent, and picks up a brick — then puts it down.</p>
+  </div>
+
+  <div class="sig-grid">
+    <div class="sig-item">
+      <span class="sig-label">Dramatic Significance</span>
+      <p>Churchill establishes the surrealist, non-naturalistic mode immediately. The dinner party is Marlene's psychological landscape, not external reality. The transition to the mundane employment agency is deliberately jarring.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Major Themes</span>
+      <p>Life under the patriarchy; women's stories; motherhood as burden; female solidarity vs. isolation; sacrifice and submission; individualism vs. collective suffering.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Churchill's Overall Message</span>
+      <p>All women across all histories have suffered under patriarchal rule. Their stories converge eerily with Marlene's own life — she has not escaped the patriarchy; she has simply learned to work within it.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Brechtian Function</span>
+      <p>The non-naturalistic form prevents emotional immersion and forces the audience to analyse the parallels. Historical distancing enables political critique of the present.</p>
+    </div>
+  </div>
+
+  <table class="mini-table" style="margin-top:20px">
+    <tr><th>Guest</th><th>Historical Identity</th><th>Key Story</th><th>Mirror for Marlene</th></tr>
+    <tr><td><strong>Isabella Bird</strong></td><td>19th-century explorer, naturalist</td><td>Never had children; work recognised in her lifetime</td><td>Authentic achievement outside patriarchy — but isolated</td></tr>
+    <tr><td><strong>Lady Nijo</strong></td><td>13th-century Japanese concubine</td><td>Given to Emperor aged 14; all four children taken away; "by the fourth I felt nothing"</td><td>Conditioned submission; internalised oppression from birth</td></tr>
+    <tr><td><strong>Dull Gret</strong></td><td>Subject of Bruegel's 'Dulle Griet'</td><td>Led women to pillage Hell after children died in war</td><td>Collective female rage — suppressed, then explosive</td></tr>
+    <tr><td><strong>Pope Joan</strong></td><td>Legendary disguised female pope</td><td>Forgot she was a woman; gave birth in street during procession; stoned to death</td><td>Denial of womanhood to gain power — costs everything</td></tr>
+    <tr><td><strong>Patient Griselda</strong></td><td>Chaucer/Boccaccio folklore</td><td>Both children removed as "tests" of obedience; complied each time</td><td>Total submission to patriarchal authority</td></tr>
+  </table>
+
+  <!-- ACT 2 SCENE 1 -->
+  <h3 style="margin-top:36px">Act Two, Scene 1 — The Employment Agency (Monday Morning)</h3>
+  <div class="act-card full" style="border-top-color: var(--teal);">
+    <span class="act-badge">Act 2, Scene 1 · Realistic · Employment Agency</span>
+    <h4>Key Events</h4>
+    <p><strong>Win and Nell</strong> gossip about Marlene's promotion over Howard Kidd. Win interviews <strong>Louise</strong>, a 46-year-old woman who has worked for 21 years but was repeatedly passed over while men she trained rose above her. <strong>Angie arrives unannounced</strong>, revealing she has come to stay with Marlene in London indefinitely — the best day of her "whole life" was Marlene's last visit. <strong>Mrs. Kidd</strong> arrives to beg Marlene to relinquish the promotion so Howard can have it — she calls Marlene a "ballbreaker" and "not natural." Nell interviews <strong>Shona</strong>, who has fabricated her entire CV. Marlene coldly tells Win of the sleeping Angie: <em>"She's not going to make it."</em></p>
+
+    <h4>Dramatic Significance</h4>
+    <p>This scene grounds the play in capitalist realism after Act 1's surrealism. It demonstrates the glass ceiling (Louise), internalised misogyny (Mrs. Kidd), and competitive individualism (Win, Nell, Shona). Angie's presence provides the emotional core — her vulnerability is set against Marlene's corporate coldness.</p>
+  </div>
+
+  <div class="sig-grid">
+    <div class="sig-item">
+      <span class="sig-label">Major Themes</span>
+      <p>Gender inequality in the workplace; internalised misogyny; the limits of individual success; motherhood deferred; class and aspiration.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Churchill's Message</span>
+      <p>Even women who succeed — Marlene, Win, Nell — perpetuate the conditions that oppress other women. The employment agency which ostensibly empowers women actually oils the wheels of patriarchal capitalism.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Key Scene</span>
+      <p>Marlene saying "She's not going to make it" about Angie while Angie sleeps. The most devastating line in the play: corporate logic applied to her own biological daughter.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Counterargument</span>
+      <p>Churchill does not make Win/Nell villains — they are sympathetic figures who have internalised the rules of a game designed against them. The system, not just the individuals, is indicted.</p>
+    </div>
+  </div>
+
+  <!-- ACT 2 SCENE 2 -->
+  <h3 style="margin-top:36px">Act Two, Scene 2 — Joyce's Kitchen (One Year Earlier)</h3>
+  <div class="act-card full" style="border-top-color: var(--indigo);">
+    <span class="act-badge">Act 2, Scene 2 · Chronologically EARLIER · Flashback Structure</span>
+    <h4>Structural Note</h4>
+    <p>This scene is set <strong>one year before</strong> Act 2, Scene 1. The non-linear structure means the play ends before it begins chronologically — we already know the outcomes before seeing the causes. This is Churchill's most Brechtian structural choice.</p>
+    <h4>Key Events</h4>
+    <p>Marlene visits, bearing gifts (including the fancy dress). Angie is overjoyed — she secretly invited Marlene without telling Joyce. After Angie goes to bed, Marlene and Joyce drink whiskey and argue. Joyce reveals she miscarried when Angie was six months old because she was too exhausted from caring for Marlene's baby. Marlene reveals she has had two abortions and finds such discussions "boring." The political argument escalates: Marlene supports Thatcher; Joyce calls her "filthy." Marlene declares: <em>"I believe in the individual. Look at me."</em> Joyce replies: <em>"I am looking at you."</em> Joyce says they cannot be friends. Angie descends the stairs calling "Mum?" and simply repeats: <em>"Frightening."</em></p>
+  </div>
+
+  <div class="sig-grid">
+    <div class="sig-item">
+      <span class="sig-label">Dramatic Significance</span>
+      <p>The play's ideological heart. Every thematic conflict converges: feminism, class, motherhood, family, individualism vs. solidarity. The final word "Frightening" ends the play on a note of polysemic despair.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Chronological Effect</span>
+      <p>Because we have already seen Angie dismissed by Marlene in Act 2 Scene 1, we now understand the full tragedy. The structure makes the ending more devastating — retrospective knowledge deepens the irony.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">Churchill's Message</span>
+      <p>Individualist feminism leaves casualties. Joyce has borne the entire cost of Marlene's ambition: raising Angie, miscarrying, working four cleaning jobs. "Look at me" / "I am looking at you" — Churchill presents both as valid, but endorses Joyce's socialist critique.</p>
+    </div>
+    <div class="sig-item">
+      <span class="sig-label">"Frightening" — Polysemy</span>
+      <p>Angie's nightmare. Her discovery of the truth about her parentage. The violence of the sisters' argument. Churchill's verdict on Thatcherism. The "frightening" future for girls like Angie. A fourth-wall break: Churchill's direct address to the audience.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 2: CHARACTERS -->
+<!-- ═══════════════════════════════════════ -->
+<div id="characters" class="section">
+<div class="container">
+  <span class="section-label">Section 2</span>
+  <h2 class="section-title">Character Guide</h2>
+
+  <h3>Major Characters — Present Day</h3>
+  <div class="char-grid">
+
+    <!-- MARLENE -->
+    <div class="char-card">
+      <div class="char-name">Marlene</div>
+      <span class="char-role">Protagonist · Managing Director, Top Girls Employment Agency</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation</span>
+        <p>Ambitious, intelligent, confident, witty, decisive — and cold, self-absorbed, emotionally stunted, and contemptuous of her class origins. She has abandoned Angie to pursue her career and has had two abortions, which she dismisses as "boring."</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Role in the Play</span>
+        <p>Churchill uses Marlene as an indictment of Thatcherism and a cautionary tale. She is the play's centre of gravity, yet we are positioned to critique, not celebrate, her.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Relationships</span>
+        <ul>
+          <li><strong>Joyce</strong> — estranged sister; ideological and class opposite</li>
+          <li><strong>Angie</strong> — biological daughter abandoned to Joyce's care</li>
+          <li><strong>Historical guests</strong> — mirrors for her own psychological state</li>
+        </ul>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Thatcherite individualism; the female careerist who succeeds by adopting patriarchal values; the cost of ambition borne by others.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag theme-success">Success</span>
+        <span class="char-tag theme-power">Power</span>
+        <span class="char-tag theme-class">Class</span>
+        <span class="char-tag theme-mother">Motherhood</span>
+        <span class="char-tag theme-patriarchy">Individualism</span>
+      </div>
+      <div class="char-key-quote">"I believe in the individual. Look at me." — Act 3</div>
+    </div>
+
+    <!-- JOYCE -->
+    <div class="char-card">
+      <div class="char-name">Joyce</div>
+      <span class="char-role">Marlene's Sister · Adoptive Mother of Angie</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation</span>
+        <p>Working-class, rooted in her hometown, morally principled, exhausted. Works four cleaning jobs after her husband leaves. Visits their mother every week. Has more moral integrity than Marlene but is trapped by circumstance and bitterness.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Role in the Play</span>
+        <p>Represents the flip side of Thatcherism — those left behind who carry the burdens of the ambitious. Churchill uses Joyce to endorse socialist/collective values against Marlene's individualism.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Relationships</span>
+        <ul>
+          <li><strong>Marlene</strong> — estranged sister; bears all of Marlene's abandoned responsibilities</li>
+          <li><strong>Angie</strong> — adoptive daughter; relationship strained but ultimately loving</li>
+          <li><strong>Absent mother/husband</strong> — she alone maintains these obligations</li>
+        </ul>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Socialist feminist values; collective responsibility; the invisible labour of women; the human cost of individualism.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag theme-class">Class</span>
+        <span class="char-tag theme-mother">Motherhood</span>
+        <span class="char-tag">Solidarity</span>
+        <span class="char-tag">Family</span>
+        <span class="char-tag">Sacrifice</span>
+      </div>
+      <div class="char-key-quote">"I am looking at you." — Act 3 (response to Marlene's "Look at me")</div>
+    </div>
+
+    <!-- ANGIE -->
+    <div class="char-card">
+      <div class="char-name">Angie</div>
+      <span class="char-role">Joyce's Adoptive Daughter · Marlene's Biological Daughter</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation</span>
+        <p>Sixteen years old, odd, lonely, struggling academically. Her only friend Kit is four years younger. She expresses violent impulses toward Joyce but yearns desperately for Marlene's love. Speaks in simple, clipped sentences; wears the too-small fancy dress.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Role in the Play</span>
+        <p>The symbolic heart of the play — the living cost of Marlene's ambition. Her final word "Frightening" is Churchill's verdict on everything. Angie is the lens through which we judge Marlene's "success."</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Relationships</span>
+        <ul>
+          <li><strong>Marlene</strong> — biological mother who abandoned her; object of adoration</li>
+          <li><strong>Joyce</strong> — adoptive mother; tense, sometimes cruel but ultimately caring relationship</li>
+          <li><strong>Kit</strong> — younger friend with sibling-like dynamic</li>
+        </ul>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The human cost of individualist ambition; the failure of Thatcherite feminism to serve working-class girls; the abandoned generation.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag theme-mother">Motherhood</span>
+        <span class="char-tag theme-class">Class</span>
+        <span class="char-tag">Abandonment</span>
+        <span class="char-tag">Identity</span>
+        <span class="char-tag">Generational Conflict</span>
+      </div>
+      <div class="char-key-quote">"That was the best day of my whole life." / "Frightening." — Act 2 &amp; 3</div>
+    </div>
+
+    <!-- KIT -->
+    <div class="char-card minor">
+      <div class="char-name">Kit</div>
+      <span class="char-role">Angie's Younger Friend (12 years old)</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Younger, sharper, and ultimately more capable than Angie. Verbally cruel but deeply attached to Angie. Declares she loves Angie even as Joyce implies Angie is a bad influence. Their relationship has a sibling-like quality — bickering, confiding, defending.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>A contrast to Angie's prospects — Kit's relative articulacy suggests she will "make it" where Angie will not, highlighting the randomness of life chances. Also embodies young female friendship as a site of genuine solidarity.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag">Female Solidarity</span>
+        <span class="char-tag theme-class">Class</span>
+        <span class="char-tag">Youth</span>
+      </div>
+    </div>
+
+    <!-- WIN -->
+    <div class="char-card minor">
+      <div class="char-name">Win</div>
+      <span class="char-role">Employment Agent · Top Girls Agency</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Gossipy, aspirational, having an affair with Howard. Has lived in California and Mexico. Went through a period of psychiatric care. Genuinely finds meaning in helping clients. She and Nell both celebrate Marlene's success while fearing it leaves no room for their own advancement.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The competitive individualism of Thatcherite feminism. Women who support women in rhetoric but compete with them in practice. Her affair with Howard also implicates her in the very system she operates within.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag">Competition</span>
+        <span class="char-tag theme-success">Ambition</span>
+        <span class="char-tag">Female Solidarity vs. Individualism</span>
+      </div>
+      <div class="char-key-quote">"There's not a lot of room upward. / Marlene's filled it up." — Act 2, Sc 1</div>
+    </div>
+
+    <!-- NELL -->
+    <div class="char-card minor">
+      <div class="char-name">Nell</div>
+      <span class="char-role">Employment Agent · Top Girls Agency</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Competitive, blunt, and self-serving. Constantly receiving inquiries from other companies. Tells Shona women must never consider people's feelings to succeed. Mirrors Marlene's values but lacks her authority.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The next generation of Thatcherite women — inheritors of Marlene's ethos who will perpetuate the same structures. Shows that the problem is systemic, not individual.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Quote</span>
+      </div>
+      <div class="char-key-quote">"Howard thinks because he's a fella the job was his as of right." — Act 2, Sc 1</div>
+    </div>
+
+    <!-- LOUISE -->
+    <div class="char-card minor">
+      <div class="char-name">Louise</div>
+      <span class="char-role">Interviewee · 46 years old</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Has worked for 21 years at one company, achieving management status at 27. Has watched young men she personally trained go on to higher positions. "Nobody notices me." Her work is perfect precisely because it is invisible. She wants to leave not to advance but to make her employers realise what they are losing.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The invisible working woman — proof that the glass ceiling is real regardless of competence. The structural exclusion of women from power, independent of merit.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag">Gender Inequality</span>
+        <span class="char-tag theme-class">Class</span>
+        <span class="char-tag">Invisibility</span>
+        <span class="char-tag theme-power">Power</span>
+      </div>
+      <div class="char-key-quote">"I've seen young men who I trained go on, in my own company or elsewhere, to higher things. Nobody notices me." — Act 2, Sc 1</div>
+    </div>
+
+    <!-- JEANINE -->
+    <div class="char-card minor">
+      <div class="char-name">Jeanine</div>
+      <span class="char-role">Interviewee · Employment Agency Client</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Young woman seeking better-paid work; engaged to be married. Marlene advises her to conceal her engagement from prospective employers. A brief but significant scene showing how women's personal aspirations are treated as professional liabilities.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The systemic penalisation of women's femininity in the workplace. Women are forced to choose between professional and personal lives.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag">Gender Roles</span>
+        <span class="char-tag">Sacrifice</span>
+        <span class="char-tag theme-mother">Motherhood</span>
+      </div>
+    </div>
+
+    <!-- MRS KIDD -->
+    <div class="char-card minor">
+      <div class="char-name">Mrs. Kidd</div>
+      <span class="char-role">Howard's Wife · Internalised Misogynist</span>
+      <div class="char-section">
+        <span class="char-section-title">Presentation &amp; Role</span>
+        <p>Has devoted her entire life to Howard's career advancement, believing this would secure her own position. When Howard is passed over for Marlene's promotion, she comes to beg Marlene to relinquish it. Calls Marlene a "ballbreaker" and "not natural." Represents women who defend patriarchal structures against other women.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Internalised misogyny; the tragedy of women whose entire lives have been structured around male success; the complicity that the patriarchy demands of its female supporters.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag theme-patriarchy">Patriarchy</span>
+        <span class="char-tag">Internalised Oppression</span>
+        <span class="char-tag">Competition</span>
+      </div>
+      <div class="char-key-quote">"You're one of those ball breakers, that's what you are. You'll end up miserable and lonely. You're not natural." — Act 2, Sc 1</div>
+    </div>
+
+  </div>
+
+  <h3 style="margin-top:36px">Historical Dinner Party Guests (Act 1)</h3>
+  <div class="char-grid">
+
+    <!-- ISABELLA BIRD -->
+    <div class="char-card historical">
+      <div class="char-name">Isabella Bird</div>
+      <span class="char-role">Historical · 19th-century English Explorer &amp; Writer</span>
+      <div class="char-section">
+        <span class="char-section-title">Identity &amp; Role</span>
+        <p>Real historical figure. First woman elected Fellow of the Royal Geographical Society. Never had children; her work was honoured in her lifetime. Churchill bases her dialogue on Bird's own writings. The most "free" of all the guests.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Mirror for Marlene</span>
+        <p>Shows that authentic female achievement is possible outside patriarchal constraints — but requires total renunciation of conventional femininity. Also isolated and ultimately melancholic.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Authentic female achievement; the woman who succeeded on her own terms without adopting masculine corporate behaviour; possibility without the cost.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Themes</span>
+        <span class="char-tag theme-success">Success</span>
+        <span class="char-tag">Travel as Freedom</span>
+        <span class="char-tag">Solidarity</span>
+        <span class="char-tag">Women's Stories</span>
+      </div>
+      <div class="char-key-quote">"I found it impossible to stay in one place." / "To yourself surely, we're here to celebrate your success." — Act 1</div>
+    </div>
+
+    <!-- LADY NIJO -->
+    <div class="char-card historical">
+      <div class="char-name">Lady Nijo</div>
+      <span class="char-role">Historical · 13th-century Japanese Concubine-Turned-Nun</span>
+      <div class="char-section">
+        <span class="char-section-title">Identity &amp; Role</span>
+        <p>Real historical figure. Given to the Emperor by her own father at age 14. Had four children, all taken away — by the fourth, "I felt nothing." Fell out of favour, became a wandering Buddhist nun. Her memoir <em>Towazugatari</em> survives.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Mirror for Marlene</span>
+        <p>Shows how patriarchy can be internalised from birth — raised specifically for male service. Her emotional numbing parallels Marlene's emotional atrophy. Both were conditioned to see their own oppression as normal.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Conditioned submission; internalised oppression; women raised to serve; the erasure of maternal feeling through repeated trauma.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Quote</span>
+      </div>
+      <div class="char-key-quote">"That was what I was brought up for from a baby." — Act 1</div>
+    </div>
+
+    <!-- POPE JOAN -->
+    <div class="char-card historical">
+      <div class="char-name">Pope Joan</div>
+      <span class="char-role">Legendary · Disguised Female Pope of the Middle Ages</span>
+      <div class="char-section">
+        <span class="char-section-title">Identity &amp; Role</span>
+        <p>Legendary figure who disguised herself as a man to ascend to the papacy. She had so completely suppressed her womanhood that she did not recognise her own pregnancy. Gave birth during a religious procession; was stoned to death by her cardinals.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Mirror for Marlene</span>
+        <p>The closest parallel to Marlene — both denied their womanhood to gain power in a man's world; both paid the price through their children. Joan's story is Marlene's story taken to its logical, violent conclusion.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>The danger of total self-denial in pursuit of power; the paradox of women who must erase themselves to succeed; the patriarchy's punishment of female ambition.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Key Quote</span>
+      </div>
+      <div class="char-key-quote">"I didn't know what was happening. I thought I was getting fatter... I wasn't used to having a woman's body." — Act 1</div>
+    </div>
+
+    <!-- DULL GRET -->
+    <div class="char-card historical">
+      <div class="char-name">Dull Gret</div>
+      <span class="char-role">Folkloric · Subject of Bruegel's 'Dulle Griet' (1562)</span>
+      <div class="char-section">
+        <span class="char-section-title">Identity &amp; Role</span>
+        <p>Depicted in a Flemish Renaissance painting leading women to pillage Hell. In Churchill's hands, Gret is a woman of few words who unleashes her full story in one powerful late monologue. She watched her children die in war, then led the women of her village through Hell to fight evil at its root.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Mirror for Marlene</span>
+        <p>Represents the collective female rage that Marlene has replaced with individual ambition. Where Marlene climbs alone, Gret fights collectively. Often doubled with Angie in productions.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Female collective rage and resistance; suppressed fury; women who fight back rather than comply; the power of collective action over individual advancement.</p>
+      </div>
+      <div class="char-key-quote">"Oh we give them devils such a beating." — Act 1</div>
+    </div>
+
+    <!-- PATIENT GRISELDA -->
+    <div class="char-card historical">
+      <div class="char-name">Patient Griselda</div>
+      <span class="char-role">Folkloric · Figure from Boccaccio and Chaucer</span>
+      <div class="char-section">
+        <span class="char-section-title">Identity &amp; Role</span>
+        <p>A peasant woman elevated to wealth by a Marquis who then "tested" her obedience by removing both her children (apparently to have them killed), then divorcing and humiliating her before revealing the children were alive. She endured all of this without complaint.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Mirror for Marlene</span>
+        <p>The ultimate symbol of female submission — the most uncomfortable guest for Marlene, who cannot bear her story. Griselda's total internalisation of patriarchal values reveals how normalised oppression can become.</p>
+      </div>
+      <div class="char-section">
+        <span class="char-section-title">Symbolises</span>
+        <p>Submission; internalised oppression; the patriarchy's use of female complicity to sustain itself; the violence of "virtue" when virtue means self-erasure.</p>
+      </div>
+      <div class="char-key-quote">"It was always easy because I always knew I would do what he said." — Act 1</div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 3: THEMES & QUOTES -->
+<!-- ═══════════════════════════════════════ -->
+<div id="themes" class="section">
+<div class="container">
+  <span class="section-label">Section 3</span>
+  <h2 class="section-title">Quotations Bank Organised by Theme</h2>
+
+  <!-- THEME 1: FEMINISM -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">01</div>
+      <div class="theme-title-group">
+        <h3>Feminism — Individualist vs. Socialist</h3>
+        <span class="theme-def">The play's central ideological debate: does individual female success constitute feminist progress? Churchill distinguishes sharply between liberal/individualist feminism (Marlene) and socialist/collective feminism (Joyce).</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Real feminist liberation requires lifting all women, not just the exceptional few. Marlene's success, built on Joyce's sacrifice and Angie's abandonment, is no liberation at all — it is the patriarchy wearing a woman's face.
+    </div>
+    <p><strong>Key Scenes:</strong> Act 1 (dinner party — all historical women succeeded within or despite oppression); Act 2 Sc 1 (Mrs. Kidd scene — internalised misogyny); Act 3 (Marlene vs. Joyce political argument).</p>
+    <p><strong>Relevant Characters:</strong> Marlene, Joyce, Mrs. Kidd, Griselda, Pope Joan, Win, Nell.</p>
+
+    <div class="quote-block">
+      <div class="quote-text">"We've all come a long way. To our courage and the way we changed our lives and our extraordinary achievements."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene</span>
+        <span class="quote-meta-item qm-act">Act 1 — Dinner Party</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Inclusive first-person plural ("we've all") is ironic — Marlene is claiming solidarity with women whose suffering she has not shared. The abstract nouns "courage" and "achievements" paper over the violence of each woman's story.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>This toast encapsulates liberal feminism's blind spot: celebrating women's achievements without examining the cost or the conditions that forced them.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Interpretation</span><p>Churchill frames Marlene's "celebration" as delusion — the audience has heard the stories and knows these are not triumphs to celebrate without qualification.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to argue that Churchill exposes the inadequacy of individual success as a feminist framework — Marlene toasts women whose suffering indicts the very system Marlene perpetuates.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I believe in the individual. Look at me." / "I am looking at you."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene / Joyce</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Marlene's imperative "Look at me" is a command — she positions herself as proof that individualism works. Joyce's echo "I am looking at you" is devastating in its simplicity: she sees not a triumph but an abandonment.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>The ideological heart of the play. The exchange encapsulates the entire Thatcherism debate in four words each.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Interpretation</span><p>Churchill deliberately refuses to resolve this exchange — both women speak their truth. But the structural positioning (Joyce's view is validated by everything we have seen) tilts the play toward Joyce's critique.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Central to any essay on feminism, class, or Churchill's political stance. Argue that the syntactic mirroring traps both women in irreconcilable worldviews, indicting the system that produced this choice.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>Churchill argues that liberal/individualist feminism — the dominant mode of Thatcherite Britain — is a form of false consciousness that leaves the majority of women behind.</li>
+        <li>The dinner party guests demonstrate that women have always been subjected to patriarchal control; Marlene's individual escape does not dismantle the structure.</li>
+        <li>The play offers no simple feminist heroine — even Joyce is compromised by bitterness and class prejudice; Churchill demands a more complex collectivism.</li>
+      </ul>
+    </div>
+    <div class="counter-arg">
+      <span class="ca-label">Counterargument / Alternative Interpretation</span>
+      <p>One might argue Churchill does not simply endorse Joyce's position — Joyce's resentment, working-class snobbery, and refusal to act are also critiqued. The play presents a genuine dilemma rather than a manifesto. Marlene's competence and autonomy are presented with some admiration.</p>
+    </div>
+  </div>
+
+  <!-- THEME 2: SUCCESS AND AMBITION -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">02</div>
+      <div class="theme-title-group">
+        <h3>Success, Power, and Ambition</h3>
+        <span class="theme-def">Churchill interrogates what "success" actually looks like for women in a patriarchal capitalist society, and whether success achieved by adopting masculine values constitutes genuine liberation.</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Financial success is not moral success. Marlene's career triumph is real — but it is built on the exploitation of other women (Joyce, Louise, Jeanine, Angie). True success would require dismantling the structure, not climbing within it.
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"Well it's not Pope but it is managing director."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene</span>
+        <span class="quote-meta-item qm-act">Act 1 — Dinner Party</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Darkly comic self-deprecation. The comparison to being Pope reveals Marlene's awareness that her achievement, while real, operates within a man's system. The sentence structure (subordinating her success with "not... but") undermines the celebration even as it makes it.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Interpretation</span><p>Churchill uses this line to undercut the triumphalist opening — Marlene knows she is celebrating within limits. "Not quite everything" (Act 2) echoes this self-awareness.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to argue that even Marlene registers the glass ceiling — her success is real but bounded. Churchill shows awareness of constraint even within the play's "triumphant" opening.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Context</span><p>First woman PM did not equal liberation for women; Thatcher's own success was achieved by adopting masculine political rhetoric and rejecting feminist concerns.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"Are you going to be in charge? / Yes I am. / I knew you'd be in charge of everything. / Not quite everything."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Angie / Marlene</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Angie's "everything" is absolute — her adoration has no nuance. Marlene's correction "not quite" is the most honest moment of self-awareness in the play: she acknowledges the limits of her power in a patriarchal world.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>A rare instance of Marlene's self-doubt breaking through her confident exterior. The exchange also shows Angie's worship — and its pathos — against Marlene's reality.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show that Churchill does not simply demonise Marlene — she is genuinely limited by the patriarchy and dimly aware of it. Her success is real but constrained.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Effect on Reader</span><p>The exchange is bittersweet — Angie's boundless faith meets Marlene's hesitation. We see both the gap between generations and the limitation of individual ambition.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>The name "Top Girls" is itself ironic — even women who reach the pinnacle remain "girls," infantilised within the very system they have mastered.</li>
+        <li>The employment agency is a symbol of capitalism's co-option of feminist goals: placing women in the workforce perpetuates rather than dismantles patriarchal structures.</li>
+        <li>Churchill shows that success within the patriarchy requires the suppression of empathy, solidarity, and ultimately identity — a pyrrhic victory.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 3: MOTHERHOOD -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">03</div>
+      <div class="theme-title-group">
+        <h3>Motherhood</h3>
+        <span class="theme-def">Almost every woman in the play has a painful, complicated relationship with motherhood. Churchill argues that under patriarchy, motherhood is constructed as a burden that holds women back — with devastating consequences for all involved.</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Motherhood under patriarchy is framed as incompatible with success, freedom, or selfhood. The result is women who abandon children (Marlene, Nijo, Joan), women whose motherhood is exploited (Joyce), and children who grow up abandoned (Angie).
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"She's not going to make it."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene (about Angie)</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Blunt declarative. "Make it" is corporate language — success is framed entirely in terms of professional and economic achievement. The absence of any maternal qualifier ("my daughter," "my niece") reveals how totally Marlene has separated herself from her biological role.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Perhaps the most chilling line in the play. Said about her own biological daughter, sleeping in the next room. Marlene evaluates Angie as a failed "product."</p></div>
+        <div class="quote-row-item"><span class="qri-label">Interpretation</span><p>Churchill shows the ultimate consequence of Thatcherite individualism: Marlene cannot see her own child except through the lens of market value. This is not freedom — it is a new form of dehumanisation.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use as the definitive indictment of Marlene's moral impoverishment. Argues that success achieved by suppressing empathy is not success but a different kind of failure.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I lost one because I was so tired looking after your fucking baby."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Joyce</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The expletive "fucking" marks the emotional threshold — Joyce, who has maintained composure throughout, breaks here. The possessive "your baby" assigns responsibility directly to Marlene. The loss is literal (a miscarriage) and symbolic (her own maternity, her own future).</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Reveals the full cost of Marlene's abandonment — Joyce did not merely raise Angie; she lost her own child in doing so. Marlene's response (dismissing it as "boring") is the play's most morally repugnant moment.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show that Marlene's freedom was purchased at a direct physical and emotional cost to her sister. The word "your" makes this cost attributable and undeniable.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Context Link</span><p>Thatcherism's dismantling of the welfare state made women's caring responsibilities heavier precisely as it celebrated female independence.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I didn't know what was happening. I thought I was getting fatter... I wasn't used to having a woman's body."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Pope Joan</span>
+        <span class="quote-meta-item qm-act">Act 1 — Dinner Party</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>"I wasn't used to having a woman's body" — Joan has so thoroughly internalised male identity that her own womanhood becomes alien. The passive voice of "I didn't know" distances her from her own experience.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Parallels Marlene's denial of maternal identity — both have suppressed their womanhood to gain power. Joan's story is Marlene's cautionary extreme.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use as the historical mirror for Marlene's contemporary situation — Churchill shows the timelessness of the cost women pay for power.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Contextual Link</span><p>Churchill cites the internalised misogyny that requires women to deny their bodies as a condition of accessing male-controlled spaces.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>Every woman in the play is defined by her relationship to motherhood — whether she is a mother, has abandoned being one, or has had motherhood imposed upon her without consent.</li>
+        <li>Churchill suggests that the patriarchy has made motherhood incompatible with ambition, presenting women with a forced choice that male professionals never face.</li>
+        <li>Angie is the play's embodiment of this contradiction — the child who was the "cost" of one woman's freedom and the burden of another's.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 4: CLASS -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">04</div>
+      <div class="theme-title-group">
+        <h3>Class and Social Mobility</h3>
+        <span class="theme-def">The Marlene/Joyce conflict is as much a class conflict as a feminist one. Churchill shows that Thatcherite feminism enabled individual class mobility while deepening class inequality for women overall.</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Marlene's "success" required and perpetuated class betrayal. She climbed the ladder and pulled it up behind her. The play insists class and gender are inseparable: you cannot liberate women without addressing class.
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I think the eighties are going to be stupendous." / "Who for?" / "For me."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene / Joyce / Marlene</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The extravagant adjective "stupendous" reveals Marlene's hyperbolic optimism. Joyce's monosyllabic "Who for?" is devastating — it exposes the class specificity behind the rhetoric of national recovery. Marlene's "For me" is honest to the point of callousness.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>One of Churchill's most efficient pieces of political theatre — three lines that encapsulate the entire Thatcherite class dynamic.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show how Churchill dramatises the differential impact of Thatcherism across class lines. The 1980s were "stupendous" for some and devastating for many others.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Context</span><p>The 1980s saw rising inequality, deindustrialisation, and the decimation of working-class communities — the "stupendous" decade was brutally selective.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I hate the working class... it means lazy and stupid."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Marlene</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The verb "hate" is extreme — this is not distancing but active contempt. Churchill gives Marlene this line precisely to shock. The definition "lazy and stupid" reveals that Marlene has absorbed the ruling class's ideological view of the working class — including the class she came from.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>This is Marlene's most morally indefensible line. It alienates the audience's remaining sympathy and confirms that her class mobility has produced self-hatred projected outward.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Counterargument</span><p>Churchill also critiques this moment — Marlene immediately qualifies and retreats ("I don't mean anything personal"). The qualification itself reveals the bad faith of the position.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show how class mobility under Thatcherism required adopting the ideological contempt of the ruling class — a form of class self-erasure parallel to Marlene's denial of her maternal identity.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I spit when I see a Rolls Royce, scratch it with my ring."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Joyce</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The physicality — spitting, scratching — shows Joyce's class anger is embodied, not just ideological. The image of the ring scratching a luxury car is both satisfying and futile: small acts of resistance against systemic power.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Interpretation</span><p>Churchill presents Joyce's anger sympathetically but also recognises its limits — scratching a car changes nothing structurally. The gesture is of a piece with Joyce's broader inertia.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show that Churchill does not idealise Joyce — her anger is real and valid, but it is also reactive and ultimately impotent without collective political organisation.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Context</span><p>The 1984 miners' strike, the demonisation of trade unions, and Thatcher's destruction of working-class communities are the political backdrop against which Joyce's rage must be read.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>Class and gender are structurally inseparable in Churchill's play — Marlene could not have succeeded without abandoning her class as well as her child.</li>
+        <li>Churchill shows that Thatcherite individualism is a class ideology dressed as meritocracy: "anyone can do anything if they've got what it takes" ignores structural disadvantage.</li>
+        <li>Joyce represents the structural — not personal — failure of working-class women under Thatcherism; her immobility is not laziness but enforced constraint.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 5: GENDER ROLES / PATRIARCHY -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">05</div>
+      <div class="theme-title-group">
+        <h3>Life Under the Patriarchy &amp; Gender Roles</h3>
+        <span class="theme-def">The play's foundational argument: patriarchal rule is so deeply ingrained that women across all historical periods have suffered under it, internalised it, and — often — perpetuated it.</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Patriarchy is universal and historical, not a temporary or local problem. Women who succeed within it do so on its terms. Women who refuse it are punished (Joan). Women who internalise it enforce it on other women (Mrs. Kidd). True liberation requires dismantling the structure, not mastering it.
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"Women weren't allowed in libraries."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Pope Joan</span>
+        <span class="quote-meta-item qm-act">Act 1 — Dinner Party</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The passive voice "weren't allowed" locates agency with the excluding structure, not with women. The simplicity of the statement — six words — renders the injustice starkly. No rhetoric needed.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Joan had to disguise herself as a man to access education — a direct historical parallel to Marlene adopting masculine corporate behaviour to succeed.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use as evidence that Churchill treats the patriarchy as a transhistorical system — the specific barriers change (libraries vs. boardrooms) but the structure of exclusion persists.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"What's it going to do to him working for a woman? I think if it was a man he'd get over it as something normal."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Mrs. Kidd</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>"Something normal" — Mrs. Kidd identifies male authority as "normal" and female authority as aberrant. The rhetorical question positions the audience as implicitly sharing her concern, before Churchill undercuts it.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Exposes how internalised the assumption of male authority has become. Mrs. Kidd does not see herself as a misogynist — she sees herself as a realist.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show Churchill's critique of internalised misogyny: the most dangerous patriarchal enforcers are women who have accepted the terms of their own oppression.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Irony</span><p>Howard's emotional breakdown (sleeplessness, physical illness) is itself a stereotypically "feminine" response — he is failing the very masculine ideal he claims to represent.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I've seen young men who I trained go on, in my own company or elsewhere, to higher things. Nobody notices me."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Louise</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>"Nobody notices me" — the short declarative is quietly devastating. Louise does not demand recognition in hyperbolic terms; her understatement makes the injustice more visible.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Louise represents the invisible working woman — competent, dedicated, and systematically erased. She is the real face of gender inequality in the workplace, not the exceptional case of Marlene's promotion.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show that Churchill's critique extends beyond individual ambition — systemic invisibility is the norm for most women, not the exception.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>The dinner party is Churchill's most powerful argument for the transhistorical nature of patriarchy — women across five centuries share the same fundamental oppressions.</li>
+        <li>Churchill shows that the patriarchy operates through women as well as against them — Mrs. Kidd, Nell, and even Marlene are its enforcers as much as its victims.</li>
+        <li>Gender inequality is shown to be structural and systemic, not reducible to individual behaviour — Louise's invisibility is not a personal failure but an institutional one.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 6: FEMALE SOLIDARITY vs INDIVIDUALISM -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">06</div>
+      <div class="theme-title-group">
+        <h3>Female Solidarity vs. Competitive Individualism</h3>
+        <span class="theme-def">Churchill explores the tension between women supporting each other collectively and the competitive individualism demanded by capitalist patriarchy. The dinner party promises solidarity; the employment agency delivers competition.</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      Genuine solidarity between women is possible (Gret's monologue, the dinner party's moments of connection) but is systematically undermined by the competitive individualism of Thatcherite capitalism. Women compete with each other because the system creates artificial scarcity of opportunity.
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"There's not a lot of room upward. / Marlene's filled it up."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Nell / Win</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The spatial metaphor "room upward" reveals that advancement is zero-sum in this world — one woman's gain is another's ceiling. "Filled it up" reduces Marlene to an obstacle, not an ally.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Even Marlene's supporters cannot help viewing her success as a threat. This is not personal malice but structural — the glass ceiling creates competition among women.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to show that Churchill identifies the glass ceiling as the structural cause of female competition — solidarity is impossible when scarcity is manufactured by the system.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I never consider people's feelings."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Shona</span>
+        <span class="quote-meta-item qm-act">Act 2, Scene 1</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Shona parrots what she thinks Nell wants to hear — the absence of empathy as a professional credential. The line is both a performance and, horrifyingly, a correct reading of the system's demands.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>Churchill uses Shona's lie to expose the truth about what the corporate world requires of women: the suppression of the very qualities — empathy, care, consideration — that patriarchy then derides as "feminine weakness."</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to argue that capitalism co-opts women by requiring them to internalise the values that oppress them, creating a feedback loop of individualised misogyny.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>The dinner party is Churchill's vision of what genuine female solidarity could look like — women sharing stories, connecting across difference — but it remains in the realm of fantasy and alcohol.</li>
+        <li>The employment agency is the reality: women competing in a system that will never truly reward them equally, and doing so by suppressing solidarity.</li>
+        <li>Gret's monologue in Act 1 is the play's greatest image of collective female action — but it is set in Hell, which Churchill may intend as a comment on what it takes to mobilise collective rage.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 7: SACRIFICE -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">07</div>
+      <div class="theme-title-group">
+        <h3>Sacrifice and the Cost of Ambition</h3>
+        <span class="theme-def">Every woman in the play has sacrificed something — or has had something sacrificed by her — in the pursuit of survival, freedom, or success. Churchill asks: who pays the price, and is the price worth it?</span>
+      </div>
+    </div>
+    <div class="theme-message">
+      <strong>Churchill's Message</strong>
+      The costs of female ambition are always borne by others — children (Angie), sisters (Joyce), or other women (Louise, Jeanine). A society that forces women to make these sacrifices is indicting itself, not the women who make them.
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I don't know how you could leave your own child." / "You were quick enough to take her."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Joyce / Marlene</span>
+        <span class="quote-meta-item qm-act">Act 3</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>Joyce's question is moral and genuine. Marlene's response is defensive and deflecting — she reframes her abandonment as Joyce's eagerness, turning a crime into a favour. "Quick enough" carries accusatory speed — implies greed on Joyce's part.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>This exchange reveals Marlene's inability to accept moral responsibility — the defining characteristic of her Thatcherite individualism. She cannot own the sacrifice because owning it would require confronting its cost.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to argue that Marlene's greatest failure is not ambition itself but the refusal to acknowledge the cost her ambition imposed on others — a moral blindness that Churchill presents as the defining pathology of Thatcherism.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>The historical guests all sacrificed their maternal identity — willingly or not — in pursuit of or in service to power. Churchill positions these sacrifices as structurally enforced, not freely chosen.</li>
+        <li>The play suggests that the only way to avoid sacrifice under patriarchy is to avoid ambition altogether (Joyce) — which is itself a sacrifice, of a different kind.</li>
+        <li>Churchill refuses to assign blame to individuals — the structure that forces these impossible choices is the true subject of her critique.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- THEME 8: GENERATIONAL CONFLICT / IDENTITY -->
+  <div class="theme-block">
+    <div class="theme-header">
+      <div class="theme-number">08</div>
+      <div class="theme-title-group">
+        <h3>Identity, Generational Conflict &amp; Oppression</h3>
+        <span class="theme-def">The play traces how identities — as mothers, daughters, workers, women — are shaped and distorted by patriarchal capitalism, and how these distortions pass between generations.</span>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"Frightening."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Angie</span>
+        <span class="quote-meta-item qm-act">Act 3 — Final Line</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>A single adjective that functions as the play's entire thesis. Polysemic to an extraordinary degree. The present participle form suggests ongoing, unresolved fear — not a completed event but a continuing state.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>The final word of the play. The structural choice to end here — one year before Act 2 — means we have already seen Angie's fate (she "won't make it"). The word arrives with retrospective devastation.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Polysemy</span><p>(1) Angie's nightmare; (2) her discovery of her parentage; (3) the argument she overheard; (4) her future (already foreclosed by Marlene's verdict); (5) Churchill's verdict on Thatcherite society; (6) a possible fourth-wall address to the audience.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use as the culminating evidence for any argument. "Frightening" is Churchill's final word — ambiguous, resonant, and deliberately unresolved. It invites critical thinking rather than closing it down.</p></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">"I think I'm my aunt's child. I think my mother's really my aunt."</div>
+      <div class="quote-meta">
+        <span class="quote-meta-item qm-speaker">Angie</span>
+        <span class="quote-meta-item qm-act">Act 1, Scene 3 (Backyard)</span>
+      </div>
+      <div class="quote-rows">
+        <div class="quote-row-item"><span class="qri-label">Language Analysis</span><p>The repeated hedging "I think" shows Angie operates on instinct — she does not know, but feels the truth. The sentence inverts the family structure linguistically ("mother's really my aunt"), enacting the confusion of identity that runs through the whole play.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Dramatic Significance</span><p>This is the first time the dramatic secret is articulated on stage. That Angie knows but cannot verify her parentage is a metaphor for the play's larger concern with hidden truths and suppressed identities.</p></div>
+        <div class="quote-row-item"><span class="qri-label">Essay Use</span><p>Use to argue that Angie's search for her true mother is also a search for identity, love, and belonging — all of which Marlene's individualism has denied her.</p></div>
+      </div>
+    </div>
+
+    <div class="essay-points">
+      <span class="ep-label">Possible Essay Arguments</span>
+      <ul>
+        <li>Angie's confused identity (who is her mother?) mirrors the play's larger confusion about what counts as "family" under capitalism — blood, labour, or love?</li>
+        <li>The generational conflict between Marlene (1980s individualism) and Joyce (1970s collectivism) suggests that ideological change shapes how people understand duty, identity, and success.</li>
+        <li>The play implies that Angie's "frightening" future is the direct inheritance of Marlene's choices — generational consequence is Churchill's indictment of how individualism reproduces its own damage.</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 4: DRAMATIC TECHNIQUES -->
+<!-- ═══════════════════════════════════════ -->
+<div id="techniques" class="section">
+<div class="container">
+  <span class="section-label">Section 4</span>
+  <h2 class="section-title">Dramatic Techniques</h2>
+
+  <div class="technique-block">
+    <div class="technique-name">Non-Linear Structure</div>
+    <div class="technique-def">The play's acts are deliberately out of chronological order: Act 1 (Saturday dinner party) → Act 2 Sc 1 (Monday at the agency) → Act 2 Sc 2 (the previous year). The play ends before it begins chronologically.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example</span><p>We see Marlene dismiss Angie ("not going to make it") in Act 2 Sc 1 before we understand — in Act 2 Sc 2 — that Angie is her biological daughter. Retrospective knowledge creates devastating irony.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Effect on Audience</span><p>The audience already knows the emotional cost before learning the backstory — this reversal of the usual cause/effect structure implicates us in the moral judgment. We are not surprised; we are confirmed.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Contribution to Meaning</span><p>The non-linear structure is a political statement: we see consequences before causes, forcing us to ask not "what happened?" but "why does this keep happening?"</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Churchill's disruption of chronology means the audience processes Angie's abandonment as a fait accompli before understanding its genesis — transforming the final scene from revelation to confirmation of tragedy."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Overlapping Dialogue</div>
+    <div class="technique-def">Churchill's famous stage direction requires characters to talk over each other mid-sentence, creating simultaneous speech, interruption, and interference. Marked in the text with '/' indicating where the next speaker begins.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example (Act 1)</span><p>The dinner party features constant overlapping as all five women try to share their stories simultaneously. Their voices collide, creating chaos and energy but also demonstrating the impossibility of being truly heard.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Effect on Audience</span><p>Exhilarating and disorienting simultaneously. Replicates the experience of women's voices being crowded out — even by each other. Creates genuine dramatic energy while representing structural silencing.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Contribution to Meaning</span><p>Women are rarely truly heard — even in a space dedicated to them (the dinner party). The technique enacts the thematic argument that women's voices are structurally marginalised.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"The overlapping dialogue in Act 1 formally represents the historical silencing of women's voices: even in a space dedicated to female solidarity, women cannot fully hear each other — mirroring the structural competition Churchill critiques."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Doubling / Actor Parallels</div>
+    <div class="technique-def">In the original and most major productions, the seven actresses double the historical guests with contemporary characters. The doublings are not arbitrary — they draw precise thematic parallels between past and present.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Dull Gret / Angie</span><p>Both express inarticulate, suppressed rage. Both are dismissed by society as "simple." Gret acts collectively; Angie has no such community.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Isabella Bird / Joyce</span><p>Ironic contrast — Isabella's world travels set against Joyce's permanent entrapment in her hometown.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Pope Joan / Mrs. Kidd</span><p>Both defined by their relationship to male power and authority. Joan transcended it; Mrs. Kidd enforces it.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Contribution to Meaning</span><p>Women's struggles across history are connected — the same structures, the same costs. The actor's body becomes a site of historical continuity.</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Mixing Fantasy and Realism</div>
+    <div class="technique-def">Act 1 is surrealist — historical women from different centuries share a dinner table in contemporary London. Acts 2 and 3 are realistic. The tonal shift is deliberate and jarring.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Effect</span><p>Churchill establishes that she is not writing naturalistic drama. The fantasy of Act 1 is Marlene's psychological landscape — it reveals her inner state and her historical context, not external reality.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Contribution to Meaning</span><p>The contrast between the richly imagined fantasy dinner party and the mundane offices of Act 2 argues that the inner lives of women (including their historical consciousness) are richer and more complex than the commercial world allows.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"The shift from surrealist fantasy in Act 1 to documentary realism in Acts 2 and 3 is Churchill's formal argument: women's historical suffering informs their present conditions, but the corporate world has no room for this depth of context."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Symbolism</div>
+    <div class="technique-def">Churchill embeds rich symbolic significance in objects, names, and spaces throughout the play.</div>
+    <table class="mini-table" style="margin-top:10px">
+      <tr><th>Symbol</th><th>Meaning</th><th>Act/Scene</th></tr>
+      <tr><td><strong>The Fancy Dress</strong></td><td>Angie's too-small dress given by Marlene — she tries to inhabit Marlene's world but it doesn't fit. Symbol of the gap between aspiration and working-class reality.</td><td>Act 1 Sc 3 / Act 2 Sc 2</td></tr>
+      <tr><td><strong>The Brick</strong></td><td>Angie picks up a brick to kill her mother. Represents violent despair and abandonment. She puts it down — rage contained, not resolved.</td><td>Act 1, Scene 3</td></tr>
+      <tr><td><strong>"Frightening"</strong></td><td>Polysemic final word: nightmare, truth, Churchill's verdict on Thatcherism and individualist feminism.</td><td>Act 3 — Final Line</td></tr>
+      <tr><td><strong>Top Girls Agency</strong></td><td>Thatcherite capitalism. "Girls" infantilises women. The agency places women into a system that will continue to oppress them — feminist goals co-opted by patriarchal capitalism.</td><td>All of Acts 2–3</td></tr>
+      <tr><td><strong>The Dinner Party</strong></td><td>Marlene's psychological landscape; the space of historical memory; the possibility and limits of female solidarity.</td><td>Act 1</td></tr>
+    </table>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Juxtaposition &amp; Contrast</div>
+    <div class="technique-def">Churchill places radically different worlds, characters, and time periods in structural opposition to illuminate political and thematic arguments.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example 1</span><p>Marlene vs. Joyce — the two sisters represent opposite responses to the same working-class origins: escape vs. endurance; individualism vs. collective responsibility.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Example 2</span><p>The dinner party's emotional richness vs. the employment agency's bureaucratic coldness — inner life vs. market value.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Example 3</span><p>Angie's adoration of Marlene vs. Marlene's corporate verdict on Angie — love on one side, market calculus on the other.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>Churchill's pervasive juxtapositions formally enact the play's central argument: the human cost of capitalist individualism is always visible when set against the human reality it displaces.</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Off-Stage Action</div>
+    <div class="technique-def">Significant events occur off-stage and are reported rather than shown. Churchill keeps certain actions in the realm of report, rumour, and implication.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example 1</span><p>Howard Kidd's heart attack — reported by Nell, never shown. Howard himself never appears on stage. His absence mirrors the invisibility of male fragility when masked by institutional power.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Example 2</span><p>Angie's possible matricide — the brick scene leaves open the possibility that Angie has acted. Churchill deliberately leaves this ambiguous.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>By keeping consequential events off-stage, Churchill forces the audience to hold ambiguity — to resist the cathartic resolution that naturalistic drama might offer.</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Irony</div>
+    <div class="technique-def">Churchill deploys structural, situational, and dramatic irony throughout the play to generate critical distance and political critique.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Structural Irony</span><p>The non-linear structure means the audience knows Angie's fate before understanding its causes — a form of tragic irony embedded in the play's architecture.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Dramatic Irony</span><p>The audience suspects Angie is Marlene's daughter before the characters confirm it — we watch Marlene dismiss "not going to make it" knowing (or suspecting) the full truth.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Situational Irony</span><p>"Top Girls" — a name meant to celebrate women's success — is an employment agency that perpetuates patriarchal capitalism. The feminist-sounding title conceals a system of exploitation.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Churchill's irony is structural as well as verbal: the play's non-linear form embeds the deepest irony — we celebrate Marlene's success having already witnessed its human cost."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block">
+    <div class="technique-name">Fragmented Narrative &amp; Stage Directions</div>
+    <div class="technique-def">Churchill's stage directions are precise and politically significant. The fragmented, overlapping quality of dialogue — especially the '/' symbol — gives the text a visual and structural expression of its thematic concerns.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Stage Direction Example</span><p>"Angie picks up a brick and holds it." — the minimal stage direction is all the more powerful for what it does not say. The audience must fill the gap.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Effect</span><p>Spare stage directions create space for directorial interpretation while maintaining Churchill's political intent. They refuse to over-determine the audience's emotional response.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Churchill's stage directions embody her Brechtian aesthetic — sufficiently spare to prevent emotional immersion while sufficiently precise to guide political interpretation."</p></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 5: BRECHTIAN THEATRE -->
+<!-- ═══════════════════════════════════════ -->
+<div id="brecht" class="section">
+<div class="container">
+  <span class="section-label">Section 5</span>
+  <h2 class="section-title">Brechtian Theatre &amp; the Verfremdungseffekt</h2>
+
+  <div class="brecht-intro">
+    <h3 style="margin-top:0">Bertolt Brecht (1898–1956) — Key Principles</h3>
+    <p><strong>Epic Theatre:</strong> Brecht developed a theatrical mode opposed to Aristotelian naturalism. Where conventional theatre sought to produce emotional identification and catharsis, Brecht sought critical distance — he wanted audiences to think, not just feel.</p>
+    <p><strong>Verfremdungseffekt (V-Effect / Alienation Effect):</strong> Techniques designed to "make strange" the familiar, preventing the audience from becoming emotionally immersed. The audience is reminded they are watching a constructed representation of reality, not reality itself. The aim: to provoke political thinking rather than emotional release.</p>
+    <p><strong>Political Theatre:</strong> For Brecht, theatre was inherently political — it either reinforced existing ideologies or challenged them. Epic theatre aimed to show that the world as it is is not the world as it must be — social conditions are changeable, not natural or inevitable.</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-icon">★</div>
+    <p><strong>Why Churchill Draws on Brechtian Methods:</strong> Churchill, like Brecht, is a political playwright who believes theatre must provoke action, not merely produce feeling. <em>Top Girls</em> seeks to make the audience question Thatcherism, patriarchy, and individualism — not simply feel sorry for Angie or admire Marlene. Brechtian techniques prevent the comfortable resolution of emotional catharsis and force analytical engagement with political structures.</p>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Episodic Structure</div>
+    <div class="technique-def">Rather than a continuous, causally linked narrative, <em>Top Girls</em> is structured in episodes that are deliberately discontinuous, juxtaposed, and non-chronological.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example</span><p>Three distinct "worlds": the surreal dinner party, the corporate employment agency, the working-class domestic kitchen. Each episode has its own logic and atmosphere.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>Prevents the smooth emotional continuity of naturalistic drama. Forces the audience to actively construct connections between episodes rather than passively following a plot.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Political Significance</span><p>The gaps between episodes are where ideology hides — Churchill forces the audience into these gaps, asking: what connects these worlds? The answer is patriarchal capitalism.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Churchill's episodic structure, inherited from Brechtian epic theatre, prevents emotional immersion and demands analytical engagement with the political connections between historical oppression and contemporary exploitation."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Historical Distancing (Historicisation)</div>
+    <div class="technique-def">Brecht's technique of placing familiar social conditions in unfamiliar historical or cultural contexts — showing that what seems "natural" is actually historical and therefore changeable.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example</span><p>By setting the dinner party in medieval Japan, 9th-century Rome, and Chaucer's England alongside 1980s London, Churchill shows that patriarchal control of women is not a natural law but a constructed historical system with specific forms in specific times.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>The audience sees their own contemporary conditions from a defamiliarised perspective — what feels normal in 1982 London is revealed as part of a larger, continuous historical pattern of oppression.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Political Significance</span><p>If the patriarchy has historical causes, it can have historical endings. Churchill's historicisation implies that change is possible — the system is not eternal, it is constructed.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Links to Themes</span><p>Gender inequality, life under the patriarchy, women's stories — all gain political urgency when historicised: they show a pattern, not an accident.</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Alienation Effect (Verfremdungseffekt) — Non-Naturalistic Dinner Party</div>
+    <div class="technique-def">The dinner party scene is the play's most explicit alienation device — it is impossible to accept it as realistic, which forces the audience into analytical rather than empathetic engagement.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example</span><p>Women from different centuries, speaking modern English, sharing a contemporary restaurant in London. The surrealist premise prevents naturalistic suspension of disbelief.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>The audience is never allowed to "forget" they are in a theatre watching a constructed scene. This critical distance enables the political analysis Churchill intends.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Political Significance</span><p>By making the familiar strange (women at dinner) and the strange familiar (historical figures discussing contemporary concerns), Churchill defamiliarises both past and present, enabling critique of both.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"The non-naturalistic dinner party is Churchill's Verfremdungseffekt at its most theatrical — the impossible assembly of historical and fictional women alienates the audience from comfortable empathy and demands structural analysis of what connects these women's experiences."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Disruption of Chronology</div>
+    <div class="technique-def">Brecht used disruptions of linear narrative to prevent emotional immersion and to foreground the constructed nature of the theatrical experience.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example</span><p>Act 2 Scene 2 is set one year before Act 2 Scene 1. The play ends in the past — we know the future outcome of the scene we are watching, which transforms the emotional register from anticipation to retrospective grief.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>The audience holds two temporal frames simultaneously — the "past" of Act 3's scene and the "future" they have already seen. This double consciousness prevents emotional identification with a single character's perspective.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Political Significance</span><p>The disruption of chronology signals that the play is not about individual destiny but about structural patterns — the same conditions will produce the same outcomes regardless of when they occur.</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Doubling — Actors Playing Multiple Roles</div>
+    <div class="technique-def">The same actresses play historical and contemporary characters, making the historical-present connections visible in the actors' bodies rather than just in the dialogue.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Brechtian Function</span><p>This is a classic Brechtian device — it reminds the audience they are watching performance, not reality. The actor's visible duality (historical guest / contemporary character) prevents full emotional identification.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>Watching the actress who played Lady Nijo (a woman raised from birth to serve men) reappear as Win (a woman navigating a man's corporate world) creates a visceral demonstration of historical continuity.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Political Significance</span><p>The doubling argues that the same structures of oppression persist across centuries — different clothes, same conditions. This is Churchill's most physical argument for historical materialism.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"The doubling of roles — a Brechtian device — embeds Churchill's historical argument in the bodies of her actresses: the same woman who was a 13th-century concubine is now a 1982 employment agent, and the continuity of her oppression is made physically present."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Contradictions Within Characters (Gestus)</div>
+    <div class="technique-def">Brecht's concept of Gestus — the social gesture — holds that characters should embody social contradictions rather than psychological wholeness. Characters are not rounded individuals but nodes of social forces.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Example: Marlene</span><p>Marlene is simultaneously sympathetic (intelligent, ambitious, trapped by the same patriarchy she perpetuates) and indictable (cold, abandoning, class-contemptuous). She cannot be reduced to either hero or villain.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Example: Joyce</span><p>Joyce is both the play's moral centre (she maintains responsibility, solidarity, collective values) and a compromised figure (resentful, immobile, sometimes cruel to Angie).</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>Prevents the comfortable identification with a single "good" character. Forces analytical, not empathetic, engagement — the audience must evaluate contradictions rather than simply choose sides.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Churchill's characters embody Brechtian Gestus — Marlene is not a villain but a social contradiction: her success is both real and hollow, both genuine and complicit. This prevents the comfortable moral simplification that emotional theatre might offer."</p></div>
+    </div>
+  </div>
+
+  <div class="technique-block brecht">
+    <div class="technique-name">Political Theatre &amp; Audience Critical Engagement</div>
+    <div class="technique-def">Churchill, like Brecht, uses theatre as a site of political argument. The play is designed to provoke post-show debate, not comfortable catharsis.</div>
+    <div class="tech-rows">
+      <div class="tech-row-item"><span class="tri-label">Design Principle</span><p>The play's ending is deliberately unresolved — "Frightening" closes nothing. There is no cathartic release, no tragic reconciliation, no moral clarity. The audience leaves with questions, not answers.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Audience Effect</span><p>The refusal of resolution is itself a political statement: the problems Churchill identifies (Thatcherism, patriarchy, class inequality) cannot be resolved within a two-hour play. They require ongoing political engagement.</p></div>
+      <div class="tech-row-item"><span class="tri-label">Essay Application</span><p>"Like Brecht, Churchill refuses catharsis. 'Frightening' leaves the audience not with resolution but with responsibility — the unresolved ending is Churchill's demand that the audience take the political questions of the play into their own lives."</p></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SECTION 6: ESSAY TOOLKIT -->
+<!-- ═══════════════════════════════════════ -->
+<div id="toolkit" class="section">
+<div class="container">
+  <span class="section-label">Section 6</span>
+  <h2 class="section-title">Essay Toolkit — Final Revision</h2>
+
+  <div class="toolkit-grid">
+
+    <!-- 15-20 ESSENTIAL QUOTATIONS -->
+    <div class="toolkit-card full">
+      <h3>15 Essential Quotations</h3>
+      <ol>
+        <li><strong>"Well it's not Pope but it is managing director."</strong> — Marlene, Act 1. Glass ceiling; limits of women's success within patriarchy.</li>
+        <li><strong>"We've all come a long way. To our courage and the way we changed our lives and our extraordinary achievements."</strong> — Marlene, Act 1. Ironic celebration of individual success; liberal feminism's blind spots.</li>
+        <li><strong>"I wasn't used to having a woman's body."</strong> — Pope Joan, Act 1. Denial of womanhood to gain power; mirrors Marlene's suppression of maternal identity.</li>
+        <li><strong>"It was always easy because I always knew I would do what he said."</strong> — Griselda, Act 1. Total internalisation of patriarchal submission; the most uncomfortable mirror for Marlene.</li>
+        <li><strong>"Oh we give them devils such a beating."</strong> — Dull Gret, Act 1. Collective female rage as the alternative to individual ambition.</li>
+        <li><strong>"Howard thinks because he's a fella the job was his as of right."</strong> — Nell, Act 2 Sc 1. Institutional sexism normalised as "natural" male entitlement.</li>
+        <li><strong>"I've seen young men who I trained go on, in my own company or elsewhere, to higher things. Nobody notices me."</strong> — Louise, Act 2 Sc 1. The glass ceiling; systemic invisibility of women's labour.</li>
+        <li><strong>"What's it going to do to him working for a woman? I think if it was a man he'd get over it as something normal."</strong> — Mrs. Kidd, Act 2 Sc 1. Internalised misogyny; women enforcing patriarchal structures.</li>
+        <li><strong>"That was the best day of my whole life."</strong> — Angie, Act 2 Sc 1. Devastating simplicity; reveals the poverty of maternal love in Angie's life.</li>
+        <li><strong>"She's not going to make it."</strong> — Marlene, Act 2 Sc 1. Corporate logic applied to biological daughter; the ultimate indictment of individualism's moral consequences.</li>
+        <li><strong>"I never consider people's feelings."</strong> — Shona, Act 2 Sc 1. The suppression of empathy as a condition of female "success."</li>
+        <li><strong>"I think the eighties are going to be stupendous." / "Who for?" / "For me."</strong> — Marlene/Joyce, Act 3. Class-specific impact of Thatcherism; the selfishness of individualist optimism.</li>
+        <li><strong>"I believe in the individual. Look at me." / "I am looking at you."</strong> — Marlene/Joyce, Act 3. The ideological heart of the play; liberal vs. socialist feminism.</li>
+        <li><strong>"I hate the working class... it means lazy and stupid."</strong> — Marlene, Act 3. Class contempt; the ideological cost of upward mobility under Thatcherism.</li>
+        <li><strong>"Frightening."</strong> — Angie, Act 3. Churchill's final word; polysemic verdict on everything the play has explored.</li>
+      </ol>
+    </div>
+
+    <!-- 10 MOST IMPORTANT SCENES -->
+    <div class="toolkit-card">
+      <h3>10 Most Important Scenes</h3>
+      <ol>
+        <li>Act 1 — Marlene's toast ("We've all come a long way") — irony of liberal feminism's triumph.</li>
+        <li>Act 1 — Pope Joan's pregnancy monologue — denial of womanhood for power.</li>
+        <li>Act 1 — Griselda's story — internalised submission; the most uncomfortable mirror.</li>
+        <li>Act 1 — Dull Gret's monologue — collective female rage; the alternative to individualism.</li>
+        <li>Act 1 Sc 3 — Angie with the brick — suppressed rage; symbolism of abandonment.</li>
+        <li>Act 2 Sc 1 — Louise's interview — systemic invisibility; the glass ceiling unadorned.</li>
+        <li>Act 2 Sc 1 — Mrs. Kidd scene — internalised misogyny; women as patriarchy's enforcers.</li>
+        <li>Act 2 Sc 1 — "She's not going to make it" — the moral nadir of Marlene's individualism.</li>
+        <li>Act 3 — Political argument ("I believe in the individual") — the play's ideological climax.</li>
+        <li>Act 3 — Final scene / "Frightening" — polysemic conclusion; Churchill's unresolved verdict.</li>
+      </ol>
+    </div>
+
+    <!-- 10 STRONGEST CONTEXTUAL REFERENCES -->
+    <div class="toolkit-card">
+      <h3>10 Strongest Contextual References</h3>
+      <ol>
+        <li>Thatcher as Britain's first female PM (1979–1990) — does one woman's success equal feminist progress?</li>
+        <li>Thatcher's monetarism / individualism — "no such thing as society" — Marlene as Thatcher's avatar.</li>
+        <li>The Royal Court Theatre (1982) — experimental, left-leaning; Churchill as political playwright.</li>
+        <li>Second-wave feminism (1970s) — the debate between socialist and liberal feminism.</li>
+        <li>1980s deindustrialisation — the destruction of working-class communities Joyce represents.</li>
+        <li>The welfare state's dismantling — removing the collective safety net Joyce depends on.</li>
+        <li>Brecht's Epic Theatre — Churchill's debt to political theatre traditions.</li>
+        <li>Isabella Bird's actual writings — Churchill uses real historical sources to authenticate the dinner party.</li>
+        <li>Nijo's memoir <em>Towazugatari</em> — a real 13th-century woman's voice, recovered by Churchill.</li>
+        <li>Patriarchal structures of Boccaccio/Chaucer — Griselda's story retold by men to enforce female obedience; Churchill gives her back her voice.</li>
+      </ol>
+    </div>
+
+    <!-- 10 STRONGEST DRAMATIC TECHNIQUES -->
+    <div class="toolkit-card">
+      <h3>10 Strongest Dramatic Techniques</h3>
+      <ol>
+        <li><strong>Non-linear structure</strong> — consequences before causes; retrospective tragic irony.</li>
+        <li><strong>Overlapping dialogue</strong> — enacted silencing; chaos of women's voices competing.</li>
+        <li><strong>Role doubling</strong> — historical continuity embodied; Brechtian Gestus.</li>
+        <li><strong>Fantasy vs. realism</strong> — surrealist Act 1 / realistic Acts 2–3; jarring tonal shift.</li>
+        <li><strong>Symbolism</strong> — fancy dress, brick, "Frightening," the agency name.</li>
+        <li><strong>Irony</strong> — structural, dramatic, situational; pervasive and multi-layered.</li>
+        <li><strong>Historical distancing</strong> — Brechtian historicisation; patriarchy as constructed, not natural.</li>
+        <li><strong>Alienation effect</strong> — impossible dinner party; prevents emotional immersion.</li>
+        <li><strong>Unresolved ending</strong> — no catharsis; "Frightening" demands ongoing political engagement.</li>
+        <li><strong>Off-stage action</strong> — Howard's heart attack, possible matricide; ambiguity as political tool.</li>
+      </ol>
+    </div>
+
+    <!-- 10 HIGH-LEVEL INTERPRETATIONS -->
+    <div class="toolkit-card full">
+      <h3>10 High-Level Interpretations for Essays</h3>
+      <ol>
+        <li><strong>Top Girls is a critique of liberalfeminism, not a celebration of it.</strong> Churchill shows that individual women's success, achieved by adopting patriarchal values, perpetuates the structures that oppress the majority of women.</li>
+        <li><strong>The non-linear structure is itself the play's political argument.</strong> By showing consequences before causes, Churchill argues that the outcomes of Thatcherite individualism are already visible — we do not need to wait for history to judge.</li>
+        <li><strong>Marlene is both victim and perpetuator of patriarchy.</strong> She has internalised the values that oppress her and now enforces them on other women — a system that works through its victims as well as against them.</li>
+        <li><strong>The historical dinner party is Marlene's unconscious.</strong> The women she invites are not random — each mirrors an aspect of her own situation. Churchill gives Marlene a historical self-awareness that she consciously refuses to apply to herself.</li>
+        <li><strong>Angie is the play's true protagonist — its moral and emotional centre.</strong> Though she has the least power and the fewest lines, everything in the play is about her: who failed her, why, and what the cost will be.</li>
+        <li><strong>The employment agency is capitalism's co-option of feminist goals.</strong> "Top Girls" sounds like feminist success; it is actually a machine for inserting women into a system designed to exploit them while allowing a handful to succeed symbolically.</li>
+        <li><strong>Churchill presents two equally valid critiques without resolving them.</strong> Both Marlene's individualism and Joyce's collectivism are shown to be inadequate — Marlene's lacks empathy; Joyce's lacks action. The play demands a third way that the play itself does not offer.</li>
+        <li><strong>"Frightening" is the play's thesis in a single word.</strong> It is polysemic by design — Churchill refuses to reduce the play's political complexity to a single readable conclusion. The word demands interpretation rather than offering it.</li>
+        <li><strong>The patriarchy operates through women as well as against them.</strong> Mrs. Kidd, Nell, Win, and even Marlene are enforcers as well as victims. Churchill's most sophisticated political insight is that oppressive systems require the participation of the oppressed.</li>
+        <li><strong>The dinner party cannot save the women it celebrates.</strong> The moment of solidarity in Act 1 is literally impossible — these women exist only in Marlene's imagination, and their stories do not change her behaviour. Churchill shows the limits of historical consciousness without political action.</li>
+      </ol>
+    </div>
+
+    <!-- SAMPLE THESIS STATEMENTS -->
+    <div class="toolkit-card full">
+      <h3>Sample Thesis Statements by Theme</h3>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Feminism &amp; Individualism</span>
+        Churchill uses <em>Top Girls</em> to argue that liberal/individualist feminism — the dominant feminist mode of Thatcherite Britain — is a form of false liberation that leaves the majority of women behind; real feminist progress requires the collective, socialist approach that Joyce embodies but cannot yet enact.
+      </div>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Motherhood</span>
+        Through the parallel stories of Marlene, Pope Joan, Lady Nijo, and Joyce, Churchill demonstrates that under patriarchal capitalism, motherhood is systematically constructed as incompatible with ambition, freedom, and selfhood — with devastating consequences for the children left behind.
+      </div>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Class</span>
+        Churchill insists that gender and class are inseparable in <em>Top Girls</em>: Marlene's individual escape from working-class origins was only possible through class betrayal, and the play reveals that Thatcherite "meritocracy" is an ideological mask for class exploitation.
+      </div>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Dramatic Structure</span>
+        The non-linear structure of <em>Top Girls</em> is Churchill's most powerful dramatic argument: by placing consequences before causes, she transforms the play from a narrative of individual success into a structural indictment of the conditions that produce success for some and abandonment for many.
+      </div>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Thatcherism</span>
+        Churchill presents Marlene as Thatcherism's avatar: brilliant, ambitious, and genuinely successful — yet morally impoverished, emotionally stunted, and blind to the human cost her values impose on those around her, particularly the working-class women (Joyce, Angie, Louise) her "success" structurally requires.
+      </div>
+
+      <div class="thesis-item">
+        <span class="thesis-label">Brechtian Theatre</span>
+        Through her deployment of Brechtian techniques — episodic structure, historical distancing, non-naturalistic staging, and an unresolved ending — Churchill prevents the emotional catharsis of conventional theatre and demands instead the analytical engagement that might translate theatrical experience into political action.
+      </div>
+    </div>
+
+    <!-- CONNECTIONS BETWEEN THEMES, CONTEXT, METHODS -->
+    <div class="toolkit-card full">
+      <h3>Connections: Themes — Context — Dramatic Methods</h3>
+      <table class="mini-table">
+        <tr><th>Theme</th><th>Contextual Link</th><th>Dramatic Method</th></tr>
+        <tr>
+          <td><strong>Individualism vs. Collective</strong></td>
+          <td>Thatcherism: "no such thing as society"; the dismantling of collective welfare structures in 1980s Britain.</td>
+          <td>Juxtaposition of Marlene (individual success) and Joyce (collective responsibility); non-linear structure revealing the cost of individualism retrospectively.</td>
+        </tr>
+        <tr>
+          <td><strong>Motherhood as Burden</strong></td>
+          <td>The Thatcherite promotion of women in the workforce without structural support for childcare; "having it all" rhetoric.</td>
+          <td>Every historical guest has a painful relationship to motherhood; Pope Joan mirrors Marlene structurally; the dinner party's overlapping voices drown out maternal pain.</td>
+        </tr>
+        <tr>
+          <td><strong>Class Betrayal</strong></td>
+          <td>1980s deindustrialisation, rising inequality, destruction of working-class communities. The miners' strike (1984 — though just post-play) looms contextually.</td>
+          <td>Act 3's political argument; "I hate the working class" — Marlene's most revealing line; Joyce's embodied class rage (spitting, scratching).</td>
+        </tr>
+        <tr>
+          <td><strong>Patriarchy's Transhistorical Nature</strong></td>
+          <td>Churchill's feminist research into women's history; real women's memoirs (Isabella Bird, Lady Nijo); Brecht's historicisation technique.</td>
+          <td>Non-naturalistic dinner party; historical distancing; role doubling connecting past and present in a single actress's body.</td>
+        </tr>
+        <tr>
+          <td><strong>Feminist Political Theatre</strong></td>
+          <td>Brecht's Epic Theatre traditions; the Royal Court's commitment to political drama; 1970s feminist theatre movements.</td>
+          <td>Alienation effect; episodic structure; unresolved ending; disruption of chronology — all preventing catharsis and demanding analysis.</td>
+        </tr>
+        <tr>
+          <td><strong>"Frightening" — Angie's Future</strong></td>
+          <td>The reality for working-class girls in Thatcher's Britain: limited social mobility, no welfare safety net, limited educational opportunity.</td>
+          <td>Non-linear structure (we know Angie's fate before understanding its cause); polysemic final word; Angie as human cost embodied on stage.</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<footer>
+  <p>Top Girls Comprehensive Study Guide — Based on LitCharts Edition, Focused Quotations Resource &amp; Study Guide Documentation</p>
+  <p style="margin-top:8px">All quotations are drawn from the provided source documents. <span>BFI English Literature Exam Preparation.</span></p>
+</footer>
+
+</body>
+</html>
